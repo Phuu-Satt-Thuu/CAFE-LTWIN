@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|c:\\users\\toiye\\downloads\\share\\share\\quanlycafe\\quanlycafe\\frmlichsuhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|solutionrelative:quanlycafe\\frmlichsuhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\quanlycafe\\frmlichsuhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|solutionrelative:quanlycafe\\frmlichsuhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\quanlycafe\\frmloaidouong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|solutionrelative:quanlycafe\\frmloaidouong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\quanlycafe\\frmbanchay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|solutionrelative:quanlycafe\\frmbanchay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\quanlycafe\\frmbanchay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|solutionrelative:quanlycafe\\frmbanchay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\quanlycafe\\connectsql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|solutionrelative:quanlycafe\\connectsql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\quanlycafe\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|solutionrelative:quanlycafe\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\quanlycafe\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|solutionrelative:quanlycafe\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\quanlycafe\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|solutionrelative:quanlycafe\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\quanlycafe\\frmmanhinhchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|solutionrelative:quanlycafe\\frmmanhinhchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\quanlycafe\\frmmanhinhchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|solutionrelative:quanlycafe\\frmmanhinhchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\quanlycafe\\frmdoanhthutheongay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|solutionrelative:quanlycafe\\frmdoanhthutheongay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\quanlycafe\\frmdoanhthutheongay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90519D4-B85A-458B-994B-72A11CC8D3EE}|QuanLyCafe\\QuanLyCafe.csproj|solutionrelative:quanlycafe\\frmdoanhthutheongay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmLichSuHoaDon.cs",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmLichSuHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyCafe\\frmLichSuHoaDon.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmLichSuHoaDon.cs",
+              "RelativeToolTip": "QuanLyCafe\\frmLichSuHoaDon.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAwwEUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:09:18.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmLichSuHoaDon.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmLichSuHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyCafe\\frmLichSuHoaDon.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmLichSuHoaDon.cs [Design]",
+              "RelativeToolTip": "QuanLyCafe\\frmLichSuHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:09:05.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmLoaiDoUong.cs [Design - Afar (Djibouti)]",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmLoaiDoUong.cs",
+              "RelativeDocumentMoniker": "QuanLyCafe\\frmLoaiDoUong.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmLoaiDoUong.cs [Design - Afar (Djibouti)]",
+              "RelativeToolTip": "QuanLyCafe\\frmLoaiDoUong.cs [Design - Afar (Djibouti)]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:08:59.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\App.config",
+              "RelativeDocumentMoniker": "QuanLyCafe\\App.config",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\App.config",
+              "RelativeToolTip": "QuanLyCafe\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-01T01:18:22.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmDangNhap.cs",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyCafe\\frmDangNhap.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmDangNhap.cs",
+              "RelativeToolTip": "QuanLyCafe\\frmDangNhap.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAjwEIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T09:25:04.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmDangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyCafe\\frmDangNhap.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmDangNhap.cs [Design]",
+              "RelativeToolTip": "QuanLyCafe\\frmDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T09:24:57.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConnectSQL.cs",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\ConnectSQL.cs",
+              "RelativeDocumentMoniker": "QuanLyCafe\\ConnectSQL.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\ConnectSQL.cs",
+              "RelativeToolTip": "QuanLyCafe\\ConnectSQL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T08:23:02.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmBanChay.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmBanChay.cs",
+              "RelativeDocumentMoniker": "QuanLyCafe\\frmBanChay.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmBanChay.cs [Design]",
+              "RelativeToolTip": "QuanLyCafe\\frmBanChay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T05:49:18.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmBanChay.cs",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmBanChay.cs",
+              "RelativeDocumentMoniker": "QuanLyCafe\\frmBanChay.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmBanChay.cs",
+              "RelativeToolTip": "QuanLyCafe\\frmBanChay.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwFMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T05:50:13.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmManHinhChinh.cs",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmManHinhChinh.cs",
+              "RelativeDocumentMoniker": "QuanLyCafe\\frmManHinhChinh.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmManHinhChinh.cs",
+              "RelativeToolTip": "QuanLyCafe\\frmManHinhChinh.cs",
+              "ViewState": "AgIAAAkBAAAAAAAAAAAgwBsBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T05:49:10.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmDoanhThuTheoNgay.cs",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmDoanhThuTheoNgay.cs",
+              "RelativeDocumentMoniker": "QuanLyCafe\\frmDoanhThuTheoNgay.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmDoanhThuTheoNgay.cs",
+              "RelativeToolTip": "QuanLyCafe\\frmDoanhThuTheoNgay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T05:48:50.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmDoanhThuTheoNgay.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmDoanhThuTheoNgay.cs",
+              "RelativeDocumentMoniker": "QuanLyCafe\\frmDoanhThuTheoNgay.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmDoanhThuTheoNgay.cs [Design]",
+              "RelativeToolTip": "QuanLyCafe\\frmDoanhThuTheoNgay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T05:48:43.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmManHinhChinh.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmManHinhChinh.cs",
+              "RelativeDocumentMoniker": "QuanLyCafe\\frmManHinhChinh.cs",
+              "ToolTip": "C:\\Users\\toiye\\Downloads\\Share\\Share\\QuanLyCafe\\QuanLyCafe\\frmManHinhChinh.cs [Design]",
+              "RelativeToolTip": "QuanLyCafe\\frmManHinhChinh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:30:04.39Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
